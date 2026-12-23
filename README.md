@@ -1,3 +1,22 @@
+<!-- berkedrms:start -->
+# ComfyUI Corevia
+
+**The image station of my Corevia toolkit, running node-based generation locally.**
+
+Corevia'nın Görsel İstasyonu: düğüm tabanlı görsel üretim.
+
+| | |
+|---|---|
+| **Maintained here by** | [Berke Durmuş](https://github.com/Berkedrms), Full Stack Developer |
+| **What I use it for** | Building repeatable image pipelines for product and game visuals. |
+| **Built on** | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) by Comfy Org and contributors |
+| **License** | GPL-3.0, see [LICENSE](LICENSE) |
+
+The original project's documentation follows.
+
+---
+<!-- berkedrms:end -->
+
 <div align="center">
 
 # ComfyUI
