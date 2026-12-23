@@ -1,5 +1,5 @@
 <!-- berkedrms:start -->
-# ComfyUI Corevia
+# Corevia Image Lab
 
 **The image station of my Corevia toolkit, running node-based generation locally.**
 
